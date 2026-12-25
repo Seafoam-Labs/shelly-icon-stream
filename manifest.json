@@ -462,6 +462,11 @@
     "src/64x64/linux.png",
     "src/128x128/linux.png"
   ],
+  "amdgpu_top": [
+    "src/48x48/amdgpu_top.png",
+    "src/64x64/amdgpu_top.png",
+    "src/128x128/amdgpu_top.png"
+  ],
   "amdsmi": [
     "src/128x128/amdsmi.png",
     "src/64x64/amdsmi.png",
@@ -550,6 +555,11 @@
     "src/48x48/angelfish.png",
     "src/64x64/angelfish.png",
     "src/128x128/angelfish.png"
+  ],
+  "anicraft": [
+    "src/48x48/anicraft.png",
+    "src/64x64/anicraft.png",
+    "src/128x128/anicraft.png"
   ],
   "anki": [
     "src/128x128/anki.png",
@@ -1558,6 +1568,11 @@
     "src/64x64/blender.png",
     "src/128x128/blender.png"
   ],
+  "blender-bin": [
+    "src/48x48/blender-bin.png",
+    "src/64x64/blender-bin.png",
+    "src/128x128/blender-bin.png"
+  ],
   "blinken": [
     "src/48x48/blinken.png",
     "src/64x64/blinken.png",
@@ -2313,6 +2328,11 @@
     "src/128x128/cacti.png",
     "src/64x64/cacti.png",
     "src/48x48/cacti.png"
+  ],
+  "cadcraft": [
+    "src/48x48/cadcraft.png",
+    "src/64x64/cadcraft.png",
+    "src/128x128/cadcraft.png"
   ],
   "cage": [
     "src/128x128/cage.png",
@@ -3908,6 +3928,11 @@
     "src/64x64/linux.png",
     "src/128x128/linux.png"
   ],
+  "craft-anything": [
+    "src/48x48/craft-anything.png",
+    "src/64x64/craft-anything.png",
+    "src/128x128/craft-anything.png"
+  ],
   "crash": [
     "src/128x128/crash.png",
     "src/64x64/crash.png",
@@ -3954,6 +3979,11 @@
   "crqt-ng": [
     "src/64x64/crqt-ng.png",
     "src/128x128/crqt-ng.png"
+  ],
+  "crun": [
+    "src/48x48/crun.png",
+    "src/64x64/crun.png",
+    "src/128x128/crun.png"
   ],
   "cryfs": [
     "src/128x128/cryfs.png",
@@ -4229,6 +4259,11 @@
     "src/64x64/decibels.png",
     "src/128x128/decibels.png"
   ],
+  "deckcraft": [
+    "src/48x48/deckcraft.png",
+    "src/64x64/deckcraft.png",
+    "src/128x128/deckcraft.png"
+  ],
   "decoder": [
     "src/48x48/decoder.png",
     "src/64x64/decoder.png",
@@ -4383,6 +4418,11 @@
     "src/64x64/deno.png",
     "src/48x48/deno.png"
   ],
+  "designcraft": [
+    "src/48x48/designcraft.png",
+    "src/64x64/designcraft.png",
+    "src/128x128/designcraft.png"
+  ],
   "deskflow": [
     "src/64x64/deskflow.png",
     "src/128x128/deskflow.png"
@@ -4400,6 +4440,11 @@
   "detwinner": [
     "src/64x64/detwinner.png",
     "src/128x128/detwinner.png"
+  ],
+  "devario-gaming-meta": [
+    "src/48x48/devario-gaming-meta.png",
+    "src/64x64/devario-gaming-meta.png",
+    "src/128x128/devario-gaming-meta.png"
   ],
   "devede": [
     "src/48x48/devede.png",
@@ -5175,6 +5220,11 @@
     "src/64x64/editorconfig-core-c.png",
     "src/128x128/editorconfig-core-c.png"
   ],
+  "effectcraft": [
+    "src/48x48/effectcraft.png",
+    "src/64x64/effectcraft.png",
+    "src/128x128/effectcraft.png"
+  ],
   "efibootmgr": [
     "src/48x48/efibootmgr.png",
     "src/64x64/efibootmgr.png",
@@ -5899,6 +5949,11 @@
     "src/64x64/fastflowlm.png",
     "src/128x128/fastflowlm.png"
   ],
+  "faugus-launcher": [
+    "src/48x48/faugus-launcher.png",
+    "src/64x64/faugus-launcher.png",
+    "src/128x128/faugus-launcher.png"
+  ],
   "faust": [
     "src/128x128/faust.png",
     "src/64x64/faust.png",
@@ -6026,6 +6081,11 @@
     "src/64x64/fiery.png",
     "src/128x128/fiery.png"
   ],
+  "figcraft": [
+    "src/48x48/figcraft.png",
+    "src/64x64/figcraft.png",
+    "src/128x128/figcraft.png"
+  ],
   "file-roller": [
     "src/48x48/file-roller.png",
     "src/64x64/file-roller.png",
@@ -6059,6 +6119,11 @@
     "src/128x128/fillets-ng-data.png",
     "src/64x64/fillets-ng-data.png",
     "src/48x48/fillets-ng-data.png"
+  ],
+  "filmcraft": [
+    "src/48x48/filmcraft.png",
+    "src/64x64/filmcraft.png",
+    "src/128x128/filmcraft.png"
   ],
   "finch": [
     "src/128x128/finch.png",
@@ -7375,6 +7440,11 @@
     "src/128x128/fluxcd.png",
     "src/64x64/fluxcd.png",
     "src/48x48/fluxcd.png"
+  ],
+  "fluxer": [
+    "src/48x48/fluxer.png",
+    "src/64x64/fluxer.png",
+    "src/128x128/fluxer.png"
   ],
   "fluxer-canary": [
     "src/128x128/fluxer-canary.png",
@@ -9762,6 +9832,11 @@
     "src/48x48/grex.png",
     "src/64x64/grex.png",
     "src/128x128/grex.png"
+  ],
+  "gridcraft": [
+    "src/48x48/gridcraft.png",
+    "src/64x64/gridcraft.png",
+    "src/128x128/gridcraft.png"
   ],
   "griffith": [
     "src/48x48/griffith.png",
@@ -16586,6 +16661,11 @@
     "src/48x48/heimdall.png",
     "src/64x64/heimdall.png",
     "src/128x128/heimdall.png"
+  ],
+  "helicoprion": [
+    "src/48x48/helicoprion.png",
+    "src/64x64/helicoprion.png",
+    "src/128x128/helicoprion.png"
   ],
   "helium-browser-bin": [
     "src/48x48/helium-browser-bin.png",
@@ -23764,6 +23844,11 @@
     "src/64x64/liferea.png",
     "src/128x128/liferea.png"
   ],
+  "lightcraft": [
+    "src/48x48/lightcraft.png",
+    "src/64x64/lightcraft.png",
+    "src/128x128/lightcraft.png"
+  ],
   "lightdm": [
     "src/48x48/netplan.png",
     "src/64x64/netplan.png",
@@ -27588,6 +27673,11 @@
     "src/64x64/materia-kde.png",
     "src/128x128/materia-kde.png"
   ],
+  "materialcraft": [
+    "src/48x48/materialcraft.png",
+    "src/64x64/materialcraft.png",
+    "src/128x128/materialcraft.png"
+  ],
   "materialx": [
     "src/48x48/materialx.png",
     "src/64x64/materialx.png",
@@ -28260,6 +28350,11 @@
     "src/48x48/moonlight-qt.png",
     "src/64x64/moonlight-qt.png",
     "src/128x128/moonlight-qt.png"
+  ],
+  "moonshine": [
+    "src/48x48/moonshine.png",
+    "src/64x64/moonshine.png",
+    "src/128x128/moonshine.png"
   ],
   "moosefs": [
     "src/128x128/moosefs.png",
@@ -29363,6 +29458,11 @@
     "src/64x64/nicotine\u002B.png",
     "src/128x128/nicotine\u002B.png"
   ],
+  "nightjar-desktop": [
+    "src/48x48/nightjar-desktop.png",
+    "src/64x64/nightjar-desktop.png",
+    "src/128x128/nightjar-desktop.png"
+  ],
   "nikola": [
     "src/128x128/nikola.png",
     "src/64x64/nikola.png",
@@ -29882,6 +29982,11 @@
     "src/128x128/nvshmem.png",
     "src/64x64/nvshmem.png",
     "src/48x48/nvshmem.png"
+  ],
+  "nvtop": [
+    "src/48x48/nvtop.png",
+    "src/64x64/nvtop.png",
+    "src/128x128/nvtop.png"
   ],
   "nwg-clipman": [
     "src/64x64/nwg-clipman.png"
@@ -31893,6 +31998,11 @@
     "src/64x64/pdfarranger.png",
     "src/128x128/pdfarranger.png"
   ],
+  "pdfcraft": [
+    "src/48x48/pdfcraft.png",
+    "src/64x64/pdfcraft.png",
+    "src/128x128/pdfcraft.png"
+  ],
   "pdfjs": [
     "src/128x128/pdfjs.png",
     "src/64x64/pdfjs.png",
@@ -31927,6 +32037,11 @@
     "src/48x48/pear-desktop.png",
     "src/64x64/pear-desktop.png",
     "src/128x128/pear-desktop.png"
+  ],
+  "pear-desktop-bin": [
+    "src/48x48/pear-desktop-bin.png",
+    "src/64x64/pear-desktop-bin.png",
+    "src/128x128/pear-desktop-bin.png"
   ],
   "peazip": [
     "src/64x64/peazip.png",
@@ -35335,6 +35450,11 @@
     "src/64x64/photocollage.png",
     "src/128x128/photocollage.png"
   ],
+  "photocraft": [
+    "src/48x48/photocraft.png",
+    "src/64x64/photocraft.png",
+    "src/128x128/photocraft.png"
+  ],
   "photoflare": [
     "src/48x48/photoflare.png",
     "src/64x64/photoflare.png",
@@ -36053,6 +36173,11 @@
     "src/48x48/podman.png",
     "src/64x64/podman.png",
     "src/128x128/podman.png"
+  ],
+  "podman-compose": [
+    "src/48x48/podman-compose.png",
+    "src/64x64/podman-compose.png",
+    "src/128x128/podman-compose.png"
   ],
   "podman-desktop": [
     "src/128x128/podman-desktop.png",
@@ -53242,6 +53367,11 @@
     "src/64x64/soundconverter.png",
     "src/128x128/soundconverter.png"
   ],
+  "soundcraft": [
+    "src/48x48/soundcraft.png",
+    "src/64x64/soundcraft.png",
+    "src/128x128/soundcraft.png"
+  ],
   "soundfont-fluid": [
     "src/128x128/soundfont-fluid.png",
     "src/64x64/lib32-fakeroot.png",
@@ -54548,6 +54678,11 @@
     "src/64x64/terminology.png",
     "src/128x128/terminology.png"
   ],
+  "terraform": [
+    "src/48x48/terraform.png",
+    "src/64x64/terraform.png",
+    "src/128x128/terraform.png"
+  ],
   "terragrunt": [
     "src/48x48/terragrunt.png",
     "src/64x64/terragrunt.png",
@@ -55105,6 +55240,11 @@
     "src/48x48/textpieces.png",
     "src/64x64/textpieces.png",
     "src/128x128/textpieces.png"
+  ],
+  "texturecraft": [
+    "src/48x48/texturecraft.png",
+    "src/64x64/texturecraft.png",
+    "src/128x128/texturecraft.png"
   ],
   "texworks": [
     "src/48x48/texworks.png",
@@ -56622,6 +56762,11 @@
     "src/64x64/linux.png",
     "src/128x128/linux.png"
   ],
+  "tutanota-desktop-bin": [
+    "src/48x48/tutanota-desktop-bin.png",
+    "src/64x64/tutanota-desktop-bin.png",
+    "src/128x128/tutanota-desktop-bin.png"
+  ],
   "tuxclocker": [
     "src/48x48/tuxclocker.png",
     "src/64x64/tuxclocker.png",
@@ -57036,6 +57181,11 @@
     "src/48x48/vector-blf.png",
     "src/64x64/vector-blf.png",
     "src/128x128/vector-blf.png"
+  ],
+  "vectorcraft": [
+    "src/48x48/vectorcraft.png",
+    "src/64x64/vectorcraft.png",
+    "src/128x128/vectorcraft.png"
   ],
   "vehicle-command": [
     "src/48x48/vehicle-command.png",
@@ -58674,6 +58824,11 @@
     "src/128x128/woodpecker-agent.png",
     "src/64x64/woodpecker-agent.png",
     "src/48x48/woodpecker-agent.png"
+  ],
+  "wordcraft": [
+    "src/48x48/wordcraft.png",
+    "src/64x64/wordcraft.png",
+    "src/128x128/wordcraft.png"
   ],
   "wordpress": [
     "src/128x128/wordpress.png",
