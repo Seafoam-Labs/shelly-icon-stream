@@ -36760,6 +36760,26 @@
     "src/64x64/pulseview.png",
     "src/128x128/pulseview.png"
   ],
+  "punktfunk-client": [
+    "src/48x48/punktfunk-client.png",
+    "src/64x64/punktfunk-client.png",
+    "src/128x128/punktfunk-client.png"
+  ],
+  "punktfunk-host": [
+    "src/48x48/punktfunk-host.png",
+    "src/64x64/punktfunk-host.png",
+    "src/128x128/punktfunk-host.png"
+  ],
+  "punktfunk-icons": [
+    "src/48x48/punktfunk-icons.png",
+    "src/64x64/punktfunk-icons.png",
+    "src/128x128/punktfunk-icons.png"
+  ],
+  "punktfunk-seats": [
+    "src/48x48/punktfunk-seats.png",
+    "src/64x64/punktfunk-seats.png",
+    "src/128x128/punktfunk-seats.png"
+  ],
   "puppet": [
     "src/128x128/puppet.png",
     "src/64x64/puppet.png",
